@@ -1,0 +1,44 @@
+* {
+    /*medidas de caja: bordes de caja */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(85, 217, 153);
+}
+
+header {
+    background-color: aqua;
+    height: 150px;
+}
+
+nav {
+    background-color: burlywood;
+}
+
+a {
+    background-color: cadetblue;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 20%;
+    color: aliceblue;
+}
+
+/* incrustando propiedades a abuelos, padres e hijos */
+ul li a {
+    border: 3px solid #a72727;
+}
+
+/* css padre a hijo */
+
+section footer {
+    background-color: #013102;
+    color: yellow;
+}
+
+footer {
+    background-color: darkblue;
+    color: #ffffff;
+}
